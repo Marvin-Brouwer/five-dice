@@ -9,23 +9,23 @@ allowBuilds:
   esbuild: true
   sharp: true
 
-# The @rooted/* and @rooted-adapters/* alphas are published as this app needs
+# The @rooted/* and @rooted-adapters/* betas are published as this app needs
 # them, so they are always younger than the release-age gate.
 minimumReleaseAgeExclude:
-  - '@rooted-adapters/github-pages@1.0.0-alpha.28'
-  - '@rooted/adapter@1.0.0-alpha.28'
-  - '@rooted/application@1.0.0-alpha.42'
-  - '@rooted/components@1.0.0-alpha.25'
-  - '@rooted/dom-globals@1.0.0-alpha.1'
-  - '@rooted/elements@1.0.0-alpha.17'
-  - '@rooted/events@1.0.0-alpha.17'
-  - '@rooted/localization@1.0.0-alpha.22'
-  - '@rooted/markdown@1.0.0-alpha.13'
-  - '@rooted/observers@1.0.0-alpha.1'
-  - '@rooted/prerender@1.0.0-alpha.1'
-  - '@rooted/pwa@1.0.0-alpha.6'
-  - '@rooted/router@1.0.0-alpha.32'
-  - '@rooted/seo@1.0.0-alpha.20'
-  - '@rooted/util@1.0.0-alpha.15'
-  - '@rooted/storage@1.0.0-alpha.13'
-  - '@rooted/store@1.0.0-alpha.13'
+  - '@rooted-adapters/github-pages@1.0.0-beta.29'
+  - '@rooted/adapter@1.0.0-beta.29'
+  - '@rooted/application@1.0.0-beta.30'
+  - '@rooted/components@1.0.0-beta.11'
+  - '@rooted/dom-globals@1.0.0-beta.5'
+  - '@rooted/elements@1.0.0-beta.7'
+  - '@rooted/events@1.0.0-beta.5'
+  - '@rooted/localization@1.0.0-beta.26'
+  - '@rooted/markdown@1.0.0-beta.13'
+  - '@rooted/observers@1.0.0-beta.2'
+  - '@rooted/prerender@1.0.0-beta.7'
+  - '@rooted/pwa@1.0.0-beta.12'
+  - '@rooted/router@1.0.0-beta.21'
+  - '@rooted/seo@1.0.0-beta.26'
+  - '@rooted/storage@1.0.0-beta.5'
+  - '@rooted/store@1.0.0-beta.7'
+  - '@rooted/util@1.0.0-beta.4'

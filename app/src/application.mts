@@ -19,8 +19,6 @@ import './_shared/services/wake-lock.mts'
 import './_shared/services/install-prompt.mts'
 import './_shared/services/navigation-guard.mts'
 
-import packageJson from '../package.json' with { type: 'json' }
-
 const Router = router({
 	home: CultureSelect,
 	notFound: NotFoundPage,
@@ -31,7 +29,7 @@ export const Application = component({
 	name: 'five-dice-application',
 	async onMount({ append, element, create, signal }) {
 		document.title = 'Five dice'
-		localization.observeDocument({ deploymentUrl: packageJson.homepage })
+		localization.observeDocument()
 		// Menu is part of the app shell, not a per-route component. It mounts once
 		// and never re-renders on navigation, so its localization.text calls (e.g.
 		// the "Settings" section label) need the dictionary in place before this
